@@ -6,4 +6,3 @@ Here's the first few steps you should take when looking to debug an issue.
 2. Check for any errors.
 3. Type `boxzilla_options` and navigate through the object to validate if the settings are correct for the desired use case.
 4. Try manually triggering all boxes by typing `Boxzilla.show()`
-
